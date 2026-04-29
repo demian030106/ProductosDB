@@ -1,0 +1,9 @@
+config\MongoConfig.class
+app\App.class
+repository\ProductoDAO.class
+model\Producto.class
+model\Proveedor.class
+repository\IProductoDAO.class
+exception\EntityNotFoundException.class
+exception\DaoException.class
+config\MongoClientProvider.class
